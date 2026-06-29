@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+
+    <!-- Completely suppress Thymeleaf internal debug logs -->
+    <logger name="org.thymeleaf" level="OFF"/>
+    <logger name="org.thymeleaf.TemplateEngine" level="OFF"/>
+
+    <!-- Keep Karate logs normal -->
+    <logger name="com.intuit.karate" level="DEBUG"/>
+
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{HH:mm:ss.SSS} %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <root level="INFO">
+        <appender-ref ref="STDOUT"/>
+    </root>
+
+</configuration>
